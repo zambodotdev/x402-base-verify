@@ -4,7 +4,7 @@
 
 USDC payment verification on Base mainnet. No API keys. No external services. Zero dependencies.
 
-Built from the payment infrastructure powering [zambo.dev](https://zambo.dev) Day Pass — verifying live USDC transactions in production since 2026.
+Built from the payment infrastructure powering [zambo.dev](https://zambo.dev) Day Pass, verifying live USDC transactions in production since 2026.
 
 ---
 
@@ -150,7 +150,7 @@ Builds a standard x402 payment-required response body with step-by-step instruct
 
 ## How it works
 
-1. Calls `eth_getTransactionReceipt` on Base via JSON-RPC (no API key needed — public nodes)
+1. Calls `eth_getTransactionReceipt` on Base via JSON-RPC (no API key needed, public nodes)
 2. Scans the transaction logs for an ERC-20 Transfer event from the USDC contract
 3. Checks that the `to` field matches your wallet and the amount meets the minimum
 4. Falls back through multiple RPC endpoints automatically
@@ -161,7 +161,7 @@ The USDC contract on Base: `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`
 
 ## Why no API key?
 
-Base exposes public JSON-RPC endpoints. For verifying payments you don't need an Alchemy or Infura key — the public nodes are reliable enough for single-tx lookups. If you need higher throughput, pass your own RPCs in the `rpcs` option.
+Base exposes public JSON-RPC endpoints. For verifying payments you don't need an Alchemy or Infura key, the public nodes are reliable enough for single-tx lookups. If you need higher throughput, pass your own RPCs in the `rpcs` option.
 
 ---
 
