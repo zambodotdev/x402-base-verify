@@ -2,6 +2,8 @@
 
 # x402-base-verify
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 USDC payment verification on Base mainnet. No API keys. No external services. Zero dependencies.
 
 Built from the payment infrastructure powering [zambo.dev](https://zambo.dev) Day Pass, verifying live USDC transactions in production since 2026.
