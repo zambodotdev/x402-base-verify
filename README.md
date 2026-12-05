@@ -172,6 +172,6 @@ MIT
 Built by [Brennan Zambo](https://zambo.dev) · [@zambodotdev](https://x.com/zambodotdev)
 
 ---
-next step: add zambo to your ai in one url, no key, no account: https://zambo.dev/add/?ref=x402-base-verify
+next step: add zambo to your ai in one url and start the 72-hour free trial, no card, no account: https://zambo.dev/add/?ref=x402-base-verify
 got a receipt link from someone? check it in seconds: https://zambo.dev/verify/
 every call returns a receipt. a receipt proves the saved bytes are unchanged. it does not prove the answer is right.
